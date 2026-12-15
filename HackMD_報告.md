@@ -1,5 +1,5 @@
 ---
-title: 好日子集團資料治理 LAB｜（姓名／組別）
+title: 好日子集團資料治理 LAB｜
 tags: 資料治理, LAB, 交付
 ---
 
@@ -7,7 +7,7 @@ tags: 資料治理, LAB, 交付
 
 | 項目 | 內容 |
 |---|---|
-| 姓名／組員 | Kelly |
+| 姓名| Kelly |
 | 完成等級 | ⭐⭐⭐（含加分題） |
 | 使用工具 | Python 3.13（只用標準函式庫：csv、json、sqlite3、datetime）+ sqlite3 CLI |
 | 程式碼連結 | https://github.com/KellyChen413/data-governance-lab |
