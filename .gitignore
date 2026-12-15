@@ -1,0 +1,7 @@
+raw/
+work/out/
+__pycache__/
+*.db
+*.csv
+*.jsonl
+.env
