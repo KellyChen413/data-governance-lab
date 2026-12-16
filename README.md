@@ -2,7 +2,7 @@
 
 AI 大數據班「資料治理」課程實作：會員資料健檢、全通路歸戶、併購整合與隱私治理。
 
-- 報告：[HackMD_報告.md](HackMD_報告.md)
+- 報告：[資料治理 LAB 成果報告_Kelly.md](資料治理%20LAB%20成果報告_Kelly.md)
 - 程式：`work/`
   - `common.py`：公司資料標準 STD-01～07
   - `level1.py`／`level2.py`／`level3.py`：三個等級的任務
