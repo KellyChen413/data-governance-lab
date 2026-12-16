@@ -9,6 +9,7 @@ AI 大數據班「資料治理」課程實作：會員資料健檢、全通路�
   - `quality.py`：資料品質計分卡與品質關卡
   - `bonus_l3.py`：L3 加分（姓名＋生日輔助比對）
   - `main.py`、`run_pipeline.sh`：一鍵重跑（冪等、品質關卡不過就中止、步驟 log）
+- L1 練習：`level1-practice/`（逐步筆記與 `profile_l1.py`、`solve_l1.py`，放到 `~/dg_lab/work/` 執行）
 - `self_check` 結果：Level 1 **9/9**、Level 2 **10/10**、Level 3 **10/10**
 
 ---
